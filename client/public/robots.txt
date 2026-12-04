@@ -1,1 +1,5 @@
 
+User-agent: *
+Allow: /
+
+Sitemap: https://shadowmind-chi.vercel.app/sitemap.xml
